@@ -4,4 +4,5 @@ Written by the approval gate. Details are in `records/`.
 
 | Script | Version | Status | Impact | Runs ok / failed |
 |---|---|---|---|---|
+| [list-installed-apps](records/list-installed-apps.md) | v3 | reviewed, not marked safe yet | read-only | 0 / 0 |
 | [system-summary](records/system-summary.md) | v1 | ✅ safe | read-only | 1 / 0 |
