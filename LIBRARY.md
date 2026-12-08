@@ -4,6 +4,6 @@ Written by the approval gate. Details are in `records/`.
 
 | Script | Version | Status | Impact | Runs ok / failed |
 |---|---|---|---|---|
-| [inspect-controlone-install](records/inspect-controlone-install.md) | v2 | reviewed, not marked safe yet | **changes** | 0 / 0 |
+| [inspect-controlone-install](records/inspect-controlone-install.md) | v2 | reviewed, not marked safe yet | **changes** | 1 / 0 |
 | [list-installed-apps](records/list-installed-apps.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [system-summary](records/system-summary.md) | v1 | ✅ safe | read-only | 1 / 0 |
