@@ -6,7 +6,7 @@
 - SHA-256: `7ae09622d840ee5ba6e5f68ffbdff666f819d10cd383e300327ff7ecd05668da`
 - Impact: **changes the PC**
 - Reviewed: 2026-12-08
-- Runs: 1 ok, 0 failed
+- Runs: 2 ok, 0 failed
 - Review: Reads matching uninstall entries and service details; reports missing keys and errors. Loaded user profiles only. Matches identify candidates, not a verified supported uninstall method.
 - Changes: None. Reads registry and service information and prints matching entries and uninstall commands.
 - Undo: None needed; read-only.
@@ -15,4 +15,4 @@
 
 | Date | Log |
 |---|---|
-| 2026-12-08 | ran ok on 1 device |
+| 2026-12-08 | ran ok on 2 devices |
