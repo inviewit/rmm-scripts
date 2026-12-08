@@ -1,5 +1,18 @@
 # storage-event-review
 
+## v3: reviewed, not marked safe yet
+
+- File: [`scripts/A-415-storage-event-review.ps1`](../scripts/A-415-storage-event-review.ps1)
+- SHA-256: `15b4ec35795ec60836781d84bb37f7c54e7711ab9d4661e1a125f1cef0851be5`
+- Impact: **changes the PC**
+- Reviewed: 2026-12-08
+- Runs: 0 ok, 0 failed
+- Review: Reads selected System event evidence from the last seven days using raw XML; reports failures and coverage limits.
+- Changes: None; reads the System event log and prints selected event data.
+- Undo: None needed.
+- Risks: Only selected providers and IDs in the System log are reviewed; retention may be shorter than seven days. Large logs can consume substantial memory or exceed the launcher limit.
+- Changed in this version: Use raw XML from wevtutil rather than Get-WinEvent message rendering after a resource lookup failure; report query failures and selection limits.
+
 ## v2: reviewed, not marked safe yet
 
 - File: [`scripts/A-414-storage-event-review.ps1`](../scripts/A-414-storage-event-review.ps1)
