@@ -8,3 +8,4 @@ Written by the approval gate. Details are in `records/`.
 | [list-installed-apps](records/list-installed-apps.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [remove-controlone-agent](records/remove-controlone-agent.md) | v2 | reviewed, not marked safe yet | **changes** | 1 / 0 |
 | [system-summary](records/system-summary.md) | v1 | ✅ safe | read-only | 1 / 0 |
+| [verify-controlone-removal](records/verify-controlone-removal.md) | v3 | reviewed, not marked safe yet | **changes** | 0 / 0 |
