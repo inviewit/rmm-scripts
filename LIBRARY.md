@@ -7,6 +7,7 @@ Written by the approval gate. Details are in `records/`.
 | [inspect-aspnet-host-exposure](records/inspect-aspnet-host-exposure.md) | v2 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-controlone-install](records/inspect-controlone-install.md) | v2 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-controlone-residual](records/inspect-controlone-residual.md) | v1 | reviewed, not marked safe yet | read-only | 1 / 0 |
+| [inspect-framework-update-host-evidence](records/inspect-framework-update-host-evidence.md) | v1 | reviewed, not marked safe yet | read-only | 0 / 0 |
 | [inspect-iis-aspnet-security](records/inspect-iis-aspnet-security.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
 | [list-installed-apps](records/list-installed-apps.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [remove-controlone-agent](records/remove-controlone-agent.md) | v2 | reviewed, not marked safe yet | **changes** | 1 / 0 |
