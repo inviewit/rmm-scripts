@@ -4,6 +4,7 @@ Written by the approval gate. Details are in `records/`.
 
 | Script | Version | Status | Impact | Runs ok / failed |
 |---|---|---|---|---|
+| [inspect-aspnet-host-exposure](records/inspect-aspnet-host-exposure.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 0 |
 | [inspect-controlone-install](records/inspect-controlone-install.md) | v2 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-controlone-residual](records/inspect-controlone-residual.md) | v1 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [inspect-iis-aspnet-security](records/inspect-iis-aspnet-security.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
