@@ -8,7 +8,7 @@ Written by the approval gate. Details are in `records/`.
 | [inspect-classic-aspnet-process-evidence](records/inspect-classic-aspnet-process-evidence.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
 | [inspect-controlone-install](records/inspect-controlone-install.md) | v2 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-controlone-residual](records/inspect-controlone-residual.md) | v1 | reviewed, not marked safe yet | read-only | 1 / 0 |
-| [inspect-dotnet-release-registry](records/inspect-dotnet-release-registry.md) | v1 | reviewed, not marked safe yet | read-only | 0 / 0 |
+| [inspect-dotnet-release-registry](records/inspect-dotnet-release-registry.md) | v1 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-framework-update-host-evidence](records/inspect-framework-update-host-evidence.md) | v1 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-iis-aspnet-security](records/inspect-iis-aspnet-security.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
 | [list-installed-apps](records/list-installed-apps.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
