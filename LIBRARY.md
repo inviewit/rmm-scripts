@@ -11,7 +11,7 @@ Written by the approval gate. Details are in `records/`.
 | [inspect-dotnet-release-registry](records/inspect-dotnet-release-registry.md) | v1 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-framework-update-host-evidence](records/inspect-framework-update-host-evidence.md) | v1 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-iis-aspnet-security](records/inspect-iis-aspnet-security.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
-| [inspect-windows-user-profiles](records/inspect-windows-user-profiles.md) | v3 | reviewed, not marked safe yet | read-only | 0 / 0 |
+| [inspect-windows-user-profiles](records/inspect-windows-user-profiles.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [list-installed-apps](records/list-installed-apps.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [remove-controlone-agent](records/remove-controlone-agent.md) | v2 | reviewed, not marked safe yet | **changes** | 1 / 0 |
 | [storage-event-review](records/storage-event-review.md) | v3 | reviewed, not marked safe yet | **changes** | 1 / 0 |
