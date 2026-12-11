@@ -6,7 +6,7 @@
 - SHA-256: `0874f2ebc96ee310ee3ac92f30cfe0809c3afe10dcc64656fad6168be97204c8`
 - Impact: read-only
 - Reviewed: 2026-12-11
-- Runs: 3 ok, 1 failed
+- Runs: 4 ok, 1 failed
 - Review: Reads disk performance counter samples and ranks valid final process I/O samples. Invalid sample statuses are reported and excluded from measurements and rankings.
 - Changes: None; reads performance counters and prints results.
 - Undo: None needed.
@@ -15,7 +15,7 @@
 
 | Date | Log |
 |---|---|
-| 2026-12-11 | ran ok on 3 devices |
+| 2026-12-11 | ran ok on 4 devices |
 | 2026-12-11 | failed, exit code 1 on 1 device |
 
 ## v2: reviewed, not marked safe yet
