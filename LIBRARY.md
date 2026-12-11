@@ -10,8 +10,8 @@ Written by the approval gate. Details are in `records/`.
 | [inspect-controlone-residual](records/inspect-controlone-residual.md) | v1 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [inspect-dotnet-release-registry](records/inspect-dotnet-release-registry.md) | v1 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-framework-update-host-evidence](records/inspect-framework-update-host-evidence.md) | v1 | reviewed, not marked safe yet | read-only | 2 / 0 |
-| [inspect-guest-disk-timeseries](records/inspect-guest-disk-timeseries.md) | v3 | reviewed, not marked safe yet | read-only | 0 / 0 |
-| [inspect-guest-disk-timeseries](records/inspect-guest-disk-timeseries.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 0 |
+| [inspect-guest-disk-timeseries](records/inspect-guest-disk-timeseries.md) | v3 | reviewed, not marked safe yet | read-only | 3 / 1 |
+| [inspect-guest-disk-timeseries](records/inspect-guest-disk-timeseries.md) | v2 | reviewed, not marked safe yet | read-only | 1 / 0 |
 | [inspect-iis-aspnet-security](records/inspect-iis-aspnet-security.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
 | [inspect-server-resource-snapshot](records/inspect-server-resource-snapshot.md) | v1 | reviewed, not marked safe yet | read-only | 4 / 0 |
 | [inspect-windows-user-profiles](records/inspect-windows-user-profiles.md) | v3 | reviewed, not marked safe yet | read-only | 1 / 0 |
