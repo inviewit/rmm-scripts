@@ -4,7 +4,7 @@ Written by the approval gate. Details are in `records/`.
 
 | Script | Version | Status | Impact | Runs ok / failed |
 |---|---|---|---|---|
-| [discover-local-ipv4-neighbors](records/discover-local-ipv4-neighbors.md) | v4 | reviewed, not marked safe yet | **changes** | 0 / 0 |
+| [discover-local-ipv4-neighbors](records/discover-local-ipv4-neighbors.md) | v4 | reviewed, not marked safe yet | **changes** | 0 / 1 |
 | [inspect-aspnet-host-exposure](records/inspect-aspnet-host-exposure.md) | v2 | reviewed, not marked safe yet | read-only | 2 / 0 |
 | [inspect-classic-aspnet-process-evidence](records/inspect-classic-aspnet-process-evidence.md) | v2 | reviewed, not marked safe yet | read-only | 0 / 2 |
 | [inspect-controlone-install](records/inspect-controlone-install.md) | v2 | reviewed, not marked safe yet | read-only | 2 / 0 |
